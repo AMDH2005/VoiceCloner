@@ -1,6 +1,6 @@
 # Voice Cloner
 
-A small Python script that clones a voice from a short audio sample and uses it to read a poem (or any text) aloud. It uses [F5-TTS](https://github.com/SWivid/F5-TTS), a zero-shot text-to-speech model.
+A small Python script made for Ohio University's AI3100 course that clones a voice from a short audio sample and uses it to read a poem (or any text) aloud. It uses [F5-TTS](https://github.com/SWivid/F5-TTS), a zero-shot text-to-speech model.
 
 ## What it uses
 
